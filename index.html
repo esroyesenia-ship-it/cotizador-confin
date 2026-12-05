@@ -285,6 +285,99 @@ footer b{color:var(--petroleo)}
 .cond{margin-top:14px;border-left:3px solid var(--magenta);padding:8px 12px;font-size:13px;color:var(--ink-2);background:var(--tint-m);border-radius:0 10px 10px 0}
 .cond b{color:var(--magenta)}
 
+/* ---- Gift Card Navidad (v18) ---- */
+.tab[data-modo="gift"].on{border-color:var(--magenta);background:var(--magenta)}
+.gc-canje{margin:10px 0 0;font-size:13px}
+.gc-canje a{color:var(--morado);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.gc-cards{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.gcard{position:relative;display:block;cursor:pointer}
+.gcard input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.gcard .in{display:flex;flex-direction:column;height:100%;background:var(--surface);border:1.5px solid var(--line);border-top:6px solid var(--gc);border-radius:18px;padding:18px 18px 16px;transition:border-color .15s,box-shadow .15s}
+.gcard:hover .in{border-color:var(--gc)}
+.gcard input:checked + .in{border-color:var(--gc);box-shadow:0 0 0 3px color-mix(in srgb,var(--gc) 18%,transparent),var(--shadow)}
+.gcard input:focus-visible + .in{outline:3px solid var(--magenta);outline-offset:2px}
+.gcard .em{font-size:30px;line-height:1}
+.gcard h3{font-size:21px;font-weight:800;color:var(--gcx);margin-top:10px}
+.gcard .sv{font-size:13px;font-weight:600;color:var(--morado)}
+.gcard p{font-size:13px;color:var(--ink-2);margin:8px 0 0;flex:1}
+.gcard .pr{margin-top:14px;display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.gcard .pr b{font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1;color:var(--ink)}
+.gcard .pr span{font-size:12px;color:var(--muted);font-weight:600}
+.gcard .ok{position:absolute;top:14px;right:14px;width:24px;height:24px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-size:13px;font-weight:800;color:transparent}
+.gcard input:checked ~ .ok{background:var(--gc);border-color:var(--gc);color:#fff}
+#cjCode{text-transform:uppercase;letter-spacing:.03em}
+.gc-p{--gc:#00616F;--gcx:var(--petroleo)}
+.gc-o{--gc:#CF00A5;--gcx:var(--magenta)}
+.gc-vig{margin-top:12px;font-size:13px;font-weight:600;color:var(--morado)}
+.gc-pers{display:grid;gap:18px;grid-template-columns:1fr}
+@media (min-width:860px){.gc-pers{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:start}}
+.gc-pers .form{grid-template-columns:1fr}
+.gc-count{display:block;text-align:right;font-size:12px;color:var(--muted);margin-top:4px}
+.gc-count.full{color:var(--magenta);font-weight:700}
+.gc-prevlbl{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+/* Ticket */
+.gct{--gc:#00616F;--gc2:#00434D;position:relative;display:flex;border-radius:18px;color:#fff;background:var(--gc);box-shadow:0 14px 34px rgba(37,20,50,.18);overflow:hidden;font-family:var(--font);min-height:250px}
+.gct[data-tipo="ordenate"]{--gc:#CF00A5;--gc2:#8F0072}
+.gct-main{flex:1;min-width:0;padding:20px 22px;position:relative;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%22160%22%20viewBox%3D%220%200%20160%20160%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-linecap%3D%22round%22%3E%3Cg%20stroke-width%3D%221.6%22%20opacity%3D%22.22%22%3E%3Cpath%20d%3D%22M28%2018v20M18%2028h20M21%2021l14%2014M35%2021L21%2035%22/%3E%3Cpath%20d%3D%22M118%2096v16M110%20104h16M112%2098l12%2012M124%2098l-12%2012%22/%3E%3C/g%3E%3Cg%20stroke-width%3D%221.2%22%20opacity%3D%22.16%22%3E%3Cpath%20d%3D%22M128%2022v12M122%2028h12M124%2024l8%208M132%2024l-8%208%22/%3E%3Cpath%20d%3D%22M52%20118v12M46%20124h12M48%20120l8%208M56%20120l-8%208%22/%3E%3C/g%3E%3C/g%3E%3Cg%20fill%3D%22%23fff%22%20opacity%3D%22.22%22%3E%3Ccircle%20cx%3D%2278%22%20cy%3D%2240%22%20r%3D%221.8%22/%3E%3Ccircle%20cx%3D%2292%22%20cy%3D%22140%22%20r%3D%221.6%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2286%22%20r%3D%221.6%22/%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%2262%22%20r%3D%221.4%22/%3E%3Ccircle%20cx%3D%2266%22%20cy%3D%2284%22%20r%3D%221.2%22/%3E%3C/g%3E%3C/svg%3E") 0 0/160px 160px,radial-gradient(circle at 100% 0,rgba(255,255,255,.16),transparent 55%)}
+.gct-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.gct-logo{background:#fff;border-radius:10px;padding:3px 8px;line-height:0}
+.gct-logo img{height:38px;width:auto;display:block}
+.gct-tag{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:rgba(255,255,255,.18);padding:4px 9px;border-radius:999px;white-space:nowrap}
+.gct-name{margin-top:16px;font-size:26px;font-weight:800;line-height:1.1;letter-spacing:-.01em}
+.gct-serv{font-size:13px;font-weight:600;opacity:.9}
+.gct-msg{margin-top:12px;font-size:14px;font-style:italic;line-height:1.45;opacity:.96;overflow-wrap:anywhere;min-height:1.45em}
+.gct-pd{margin-top:14px;display:flex;gap:22px;flex-wrap:wrap}
+.gct-pd small,.gct-stub small{display:block;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;opacity:.75}
+.gct-pd b{display:block;font-size:16px;font-weight:700;overflow-wrap:anywhere}
+.gct-stub{flex:none;width:150px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%22160%22%20viewBox%3D%220%200%20160%20160%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-linecap%3D%22round%22%3E%3Cg%20stroke-width%3D%221.6%22%20opacity%3D%22.22%22%3E%3Cpath%20d%3D%22M28%2018v20M18%2028h20M21%2021l14%2014M35%2021L21%2035%22/%3E%3Cpath%20d%3D%22M118%2096v16M110%20104h16M112%2098l12%2012M124%2098l-12%2012%22/%3E%3C/g%3E%3Cg%20stroke-width%3D%221.2%22%20opacity%3D%22.16%22%3E%3Cpath%20d%3D%22M128%2022v12M122%2028h12M124%2024l8%208M132%2024l-8%208%22/%3E%3Cpath%20d%3D%22M52%20118v12M46%20124h12M48%20120l8%208M56%20120l-8%208%22/%3E%3C/g%3E%3C/g%3E%3Cg%20fill%3D%22%23fff%22%20opacity%3D%22.22%22%3E%3Ccircle%20cx%3D%2278%22%20cy%3D%2240%22%20r%3D%221.8%22/%3E%3Ccircle%20cx%3D%2292%22%20cy%3D%22140%22%20r%3D%221.6%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2286%22%20r%3D%221.6%22/%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%2262%22%20r%3D%221.4%22/%3E%3Ccircle%20cx%3D%2266%22%20cy%3D%2284%22%20r%3D%221.2%22/%3E%3C/g%3E%3C/svg%3E") 40px 20px/160px 160px,var(--gc2);padding:26px 16px 20px 22px;display:flex;flex-direction:column;justify-content:center;gap:4px;position:relative}
+.gct-stub b{font-size:15px;font-weight:800;margin-bottom:8px;overflow-wrap:anywhere}
+.gct-stub b.big{font-size:24px}
+.gct-stub .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;letter-spacing:0;white-space:nowrap}
+/* Cinta y moño dorados sobre la línea de corte */
+.gct-rib{position:absolute;top:0;bottom:0;right:150px;width:14px;transform:translateX(50%);z-index:2;background:linear-gradient(90deg,#C99317,#F7D774 35%,#F2BC35 60%,#C99317);box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.gct-bow{position:absolute;top:-6px;left:50%;width:70px;height:48px;transform:translateX(-50%);filter:drop-shadow(0 3px 4px rgba(0,0,0,.25))}
+.gct-holly{position:absolute;right:10px;bottom:6px;width:86px;height:58px;filter:drop-shadow(0 2px 3px rgba(0,0,0,.2))}
+.gct-star{position:absolute;top:14px;right:14px;color:#F7C948;font-size:18px;line-height:1}
+.gct-stub b.web{font-size:11px;font-weight:700;line-height:1.25;overflow-wrap:normal}
+.gct-tag{background:rgba(255,255,255,.2)!important}
+.gct-name{text-shadow:0 2px 0 rgba(0,0,0,.12)}
+.gct::before{content:"";position:absolute;inset:0;border-radius:18px;box-shadow:inset 0 0 0 3px rgba(247,201,72,.55);pointer-events:none;z-index:3}
+@media (max-width:520px){
+  .gct{flex-direction:column}
+  .gct-stub{width:auto;flex-direction:row;flex-wrap:wrap;gap:4px 18px;padding:22px 22px 14px}
+  .gct-rib{top:auto;bottom:auto;right:0;left:0;width:auto;height:14px;transform:none;position:relative;background:linear-gradient(180deg,#C99317,#F7D774 35%,#F2BC35 60%,#C99317)}
+  .gct-bow{top:50%;left:auto;right:18px;transform:translateY(-50%)}
+  .gct-holly{width:70px;height:48px}
+
+  .gct-stub > div{min-width:90px}
+  .gct-stub b{margin-bottom:0}
+}
+/* Modal: extras de gift card y canje */
+.gc-sub{grid-column:1/-1;font-size:13px;font-weight:700;color:var(--morado);margin:6px 0 -4px}
+.form .opts label,.form .opt{margin:0}
+.gc-x{margin-top:14px}
+.cj-st{font-size:13px;font-weight:600;margin:6px 0 0}
+.cj-st.ok{color:#15803D}.cj-st.bad{color:var(--magenta)}.cj-st.info{color:var(--morado)}
+.consent.gc-terms button{background:none;border:0;padding:0;color:var(--petroleo);font-weight:700;text-decoration:underline;cursor:pointer;font-size:inherit}
+.gc-ok{padding:34px 26px 28px;text-align:center}
+.gc-ok .em{font-size:44px;line-height:1}
+.gc-ok h3{font-size:24px;font-weight:800;color:var(--petroleo);margin-top:10px}
+.gc-ok p{font-size:15px;color:var(--ink-2);max-width:480px;margin:10px auto 0}
+.gc-ok .code{display:inline-block;margin-top:16px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-weight:800;font-size:18px;letter-spacing:.04em;color:var(--magenta);background:var(--tint-m);padding:8px 14px;border-radius:10px}
+.gc-ok ul{list-style:none;padding:0;margin:18px auto 0;max-width:420px;text-align:left;font-size:13px;color:var(--ink-2);display:grid;gap:4px}
+.gc-ok ul b{color:var(--ink)}
+.gc-ok .m-actions{justify-content:center}
+/* Términos */
+#gcTermsOv{z-index:70}
+#gcTermsOv .modal{max-width:520px}
+#gcTermsOv ul{margin:0;padding-left:20px;display:grid;gap:8px;font-size:14px;color:var(--ink-2)}
+/* Casillas de aceptación (estilo que faltaba desde v13) */
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--ink-2);margin-top:16px;line-height:1.45;cursor:pointer}
+.form label.consent{display:flex;font-weight:500;margin:4px 0 0}
+.consent input{margin-top:2px;width:18px;height:18px;flex:none;accent-color:var(--petroleo);padding:0;border:0;box-shadow:none}
+.consent a{color:var(--petroleo);font-weight:600}
+.consent.err{color:var(--magenta)}
+.consent.err input{outline:2px solid var(--magenta);outline-offset:2px}
 </style>
 </head>
 <body>
@@ -304,7 +397,51 @@ footer b{color:var(--petroleo)}
   <div class="tabs" role="tablist" aria-label="Tipo de servicio">
     <button class="tab on" type="button" role="tab" data-modo="mensual" aria-selected="true">Servicios mensuales<small>Ya tengo mi empresa funcionando</small></button>
     <button class="tab" type="button" role="tab" data-modo="pack" aria-selected="false">Pack Formalízate<small>Quiero crear o formalizar mi empresa</small></button>
+    <button class="tab" type="button" role="tab" data-modo="gift" aria-selected="false" hidden>🎁 Gift Card Navidad<small>Regala un buen comienzo a ese amigo o familiar emprendedor</small></button>
   </div>
+  <p class="gc-canje" id="cjLinkBox"><a href="#canje" id="cjLink">¿Te regalaron una gift card? Canjéala aquí</a></p>
+
+  <div id="modoGift" hidden>
+  <div class="step">
+    <div class="step-h"><span class="n">1</span><div><h2>Elige la gift card</h2><p>Un regalo útil para quien está empezando su emprendimiento.</p></div></div>
+    <div class="gc-cards" id="gcCards" role="radiogroup" aria-label="Gift card"></div>
+    <p class="gc-vig">Válida hasta el 30 de junio de 2027 · La recibes en PDF en menos de 24 horas después de confirmar el pago</p>
+  </div>
+  <div class="step">
+    <div class="step-h"><span class="n">2</span><div><h2>Personaliza el regalo</h2><p>Así se verá la gift card que le enviaremos.</p></div></div>
+    <div class="gc-pers">
+      <div class="panel">
+        <div class="form">
+          <div><label for="gcPara">Para (nombre de quien la recibe)</label><input id="gcPara" maxlength="40" autocomplete="off" placeholder="Ej. Camila"></div>
+          <div><label for="gcDe">De (tu firma)</label><input id="gcDe" maxlength="40" autocomplete="off" placeholder="Ej. Andrea o Tu hermana Javi"></div>
+          <div><label for="gcMsgT">Mensaje personalizado <i>(opcional)</i></label><textarea id="gcMsgT" rows="3" maxlength="140" placeholder="Ej. ¡Por tu nuevo emprendimiento! Que este 2027 sea tu año."></textarea><span class="gc-count" id="gcCount">0/140</span></div>
+        </div>
+        <p class="errmsg" id="gcErr" hidden></p>
+      </div>
+      <div>
+        <p class="gc-prevlbl">Vista previa</p>
+        <div class="gct" id="gcTicket" data-tipo="primer" aria-label="Vista previa de la gift card">
+          <div class="gct-main">
+            <div class="gct-top"><span class="gct-logo"><img id="gctLogo" alt="Confín Consultora Limitada"></span><span class="gct-tag">🎄 Feliz Navidad 2026</span></div>
+            <div class="gct-name" id="gctName"></div>
+            <div class="gct-serv" id="gctServ"></div>
+            <div class="gct-msg" id="gctMsg"></div>
+            <div class="gct-pd"><div><small>Para</small><b id="gctPara"></b></div><div><small>De</small><b id="gctDe"></b></div></div>
+            <svg class="gct-holly" viewBox="0 0 96 64" aria-hidden="true"><path d="M48 40C40 30 30 36 16 30c7-4 5-11-2-15 13 1 20-6 29-4-1 8 3 15 5 29z" fill="#2E9D57"/><path d="M48 40c8-10 18-4 32-10-7-4-5-11 2-15-13 1-20-6-29-4 1 8-3 15-5 29z" fill="#3DB36A"/><path d="M48 40C42 32 33 30 22 30M48 40c6-8 15-10 26-10" stroke="#1F7A41" stroke-width="1.4" fill="none"/><circle cx="42" cy="44" r="7" fill="#E5383B"/><circle cx="55" cy="45" r="7" fill="#D62828"/><circle cx="48.5" cy="35" r="7" fill="#EF4444"/><circle cx="40" cy="41.5" r="2" fill="#fff" opacity=".7"/><circle cx="53" cy="42.5" r="2" fill="#fff" opacity=".7"/><circle cx="46.5" cy="32.5" r="2" fill="#fff" opacity=".7"/></svg>
+          </div>
+          <div class="gct-rib" aria-hidden="true"><svg class="gct-bow" viewBox="0 0 64 44"><path d="M32 20C20 1 3 3 5 16c2 12 19 11 27 4z" fill="#F7C948" stroke="#C99317" stroke-width="1.6"/><path d="M32 20c12-19 29-17 27-4-2 12-19 11-27 4z" fill="#F7C948" stroke="#C99317" stroke-width="1.6"/><path d="M13 12c6 0 12 3 17 7M51 12c-6 0-12 3-17 7" stroke="#C99317" stroke-width="1.2" fill="none" opacity=".7"/><path d="M29 22l-9 20 6-2 4 4 2-20z" fill="#E9B52F"/><path d="M35 22l9 20-6-2-4 4-2-20z" fill="#E9B52F"/><ellipse cx="32" cy="20" rx="6.5" ry="6" fill="#F2BC35" stroke="#C99317" stroke-width="1.6"/></svg></div>
+          <div class="gct-stub">
+            <span class="gct-star" aria-hidden="true">✦</span>
+            <div><small>Código</small><b class="mono">CONFIN-NAV26-···</b></div>
+            <div><small>Válida hasta</small><b>30-06-2027</b></div>
+            <div><small>Canjéala en</small><b class="web">confinconsultora.cl<wbr>/cotiza</b></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+
 
   <div id="modoPack" hidden>
   <div class="step">
@@ -417,6 +554,10 @@ footer b{color:var(--petroleo)}
       <div class="m-head"><h3 id="mTitle">Solicitud de propuesta</h3><button type="button" class="x close" aria-label="Cerrar">×</button></div>
       <form class="m-body" id="form" novalidate>
         <div class="recap" id="recap"></div>
+        <div id="cjExtra" class="form" hidden style="margin-bottom:14px">
+          <div class="full"><label for="cjCode">Código de gift card</label><input id="cjCode" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="CONFIN-NAV26-001" maxlength="24"><p class="cj-st" id="cjSt" hidden></p></div>
+          <div class="full"><label>Servicio a canjear</label><div class="opts two" id="cjServ" role="radiogroup" aria-label="Servicio a canjear"><label class="opt"><input type="radio" name="cjServ" value="primer"><span>🚀 Pack Formalízate<i>Gift card Primer Paso</i></span></label><label class="opt"><input type="radio" name="cjServ" value="ordenate"><span>🧭 Asesoría 1 a 1<i>Gift card Ordénate</i></span></label></div></div>
+        </div>
         <div class="form">
           <div><label for="fNom">Nombres</label><input id="fNom" autocomplete="given-name"></div>
           <div><label for="fApe">Apellidos</label><input id="fApe" autocomplete="family-name"></div>
@@ -426,11 +567,36 @@ footer b{color:var(--petroleo)}
           <div><label for="fMail">Correo electrónico</label><input id="fMail" type="email" autocomplete="email"></div>
           <div class="full"><label for="fMsg">Mensaje <i>(opcional)</i></label><textarea id="fMsg" rows="3" placeholder="Cuéntanos de tu empresa: giro, si hoy tienes contador, qué te preocupa…"></textarea></div>
         </div>
+        <div id="gcExtra" class="form gc-x" hidden>
+          <div class="full"><label for="gcRut">RUT de quien compra</label><input id="gcRut" autocomplete="off" placeholder="12.345.678-9" maxlength="12"></div>
+          <div class="full"><label>Documento tributario</label><div class="opts two" role="radiogroup" aria-label="Documento tributario"><label class="opt"><input type="radio" name="gcDoc" value="boleta" checked><span>Boleta exenta</span></label><label class="opt"><input type="radio" name="gcDoc" value="factura"><span>Factura exenta</span></label></div></div>
+          <div id="gcFact" class="full form" hidden style="padding:0">
+            <div><label for="gcRazon">Razón social</label><input id="gcRazon" autocomplete="organization"></div>
+            <div><label for="gcRutEmp">RUT empresa</label><input id="gcRutEmp" placeholder="76.123.456-7" maxlength="12" autocomplete="off"></div>
+            <div><label for="gcGiro">Giro</label><input id="gcGiro"></div>
+            <div><label for="gcDir">Dirección</label><input id="gcDir" autocomplete="street-address"></div>
+          </div>
+          <div class="full"><label>¿Dónde enviamos la gift card?</label><div class="opts two" role="radiogroup" aria-label="Envío de la gift card"><label class="opt"><input type="radio" name="gcEnvio" value="mi" checked><span>A mi correo</span></label><label class="opt"><input type="radio" name="gcEnvio" value="dest"><span>Directo al correo de quien la recibe</span></label></div></div>
+          <div class="full" id="gcDestBox" hidden><label for="gcDest">Correo de quien la recibe</label><input id="gcDest" type="email" autocomplete="off" placeholder="nombre@correo.cl"></div>
+          <label class="consent gc-terms full" id="gcTermsBox"><input type="checkbox" id="gcTerms"><span>Acepto los <button type="button" id="gcTermsBtn">términos de la gift card</button>.</span></label>
+        </div>
         <label class="consent" id="consBox"><input type="checkbox" id="fCons"><span>Acepto la <a href="privacidad.html" target="_blank" rel="noopener">política de privacidad</a> y que Confín me contacte por WhatsApp o correo sobre esta cotización.</span></label>
         <p class="hint" style="margin-top:14px">Te enviaremos la propuesta a tu WhatsApp y a tu correo.</p>
         <p class="errmsg" id="err" hidden></p>
         <div class="m-actions"><button type="button" class="btn btn-muted close">Cerrar</button><button type="submit" class="btn btn-pet" id="sendBtn">Enviar solicitud</button></div>
       </form>
+    </div>
+
+    <div id="vGiftOk" hidden>
+      <div class="m-head"><h3 id="gcOkT">Solicitud recibida</h3><button type="button" class="x close" aria-label="Cerrar">×</button></div>
+      <div class="gc-ok">
+        <div class="em" id="gcOkEm">🎄</div>
+        <h3 id="gcOkH">¡Listo!</h3>
+        <p id="gcOkP"></p>
+        <div class="code" id="gcOkCode"></div>
+        <ul id="gcOkList"></ul>
+        <div class="m-actions"><button type="button" class="btn btn-pet close">Cerrar</button></div>
+      </div>
     </div>
 
     <div id="vDoc" hidden>
@@ -444,6 +610,22 @@ footer b{color:var(--petroleo)}
   </div>
 </div>
 <div class="toast" id="toast" hidden></div>
+<div class="overlay" id="gcTermsOv" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="gcTermsT">
+    <div class="m-head"><h3 id="gcTermsT">Términos de la gift card</h3><button type="button" class="x" id="gcTermsX" aria-label="Cerrar">×</button></div>
+    <div class="m-body">
+      <ul>
+        <li>Nominativa y válida solo para el servicio indicado.</li>
+        <li>Válida hasta el 30 de junio de 2027.</li>
+        <li>No canjeable por dinero ni acumulable con otras promociones.</li>
+        <li>Un solo uso por código.</li>
+        <li>El documento tributario exento se emite a nombre de quien compra.</li>
+        <li>Al canjearla, quien la recibe entregará los datos necesarios para prestar el servicio, con su autorización.</li>
+      </ul>
+      <div class="m-actions"><button type="button" class="btn btn-pet" id="gcTermsOk">Entendido</button></div>
+    </div>
+  </div>
+</div>
 
 <script>
 /* ======================= CONFIGURACIÓN (editar aquí) ======================= */
@@ -718,12 +900,14 @@ function renderPack(){
 function render(){
   const pack = st.modo==="pack";
   document.querySelectorAll(".tab").forEach(t=>{ const on=t.dataset.modo===st.modo; t.classList.toggle("on",on); t.setAttribute("aria-selected",on); });
-  $("#modoPack").hidden=!pack; $("#modoMensual").hidden=pack;
+  $("#modoPack").hidden=!pack; $("#modoMensual").hidden=pack||st.modo==="gift"; $("#modoGift").hidden=st.modo!=="gift";
+  $("#open1").textContent = st.modo==="gift" ? "Comprar gift card" : "Solicitar propuesta formal"; $("#open2").textContent = st.modo==="gift" ? "Comprar" : "Cotizar";
   $("#heroH").innerHTML = pack ? `¿Vas a emprender? <em>Formalízate</em> con nosotros` : `Encuentra el plan para tu empresa y cotiza <em>en 1 minuto</em>`;
   $("#heroP").textContent = pack ? "Creamos tu empresa y la dejamos lista para emitir facturas y boletas." : "Responde 6 preguntas y te mostramos el valor de cada plan según tu empresa.";
   $("#noteTxt").innerHTML = pack
     ? `<b>${Math.round(PK.descuento*100)}% de descuento en el pack</b> si contratas cualquiera de nuestros planes mensuales por mínimo ${PK.permanencia} meses. <b>Valor referencial:</b> el precio final se confirma después de revisar tu caso y la documentación.`
     : `<b>Valor referencial.</b> El precio final se confirma después de un diagnóstico de tu empresa (volumen real, estado de la contabilidad y necesidades específicas), por lo que puede variar.`;
+  if(st.modo==="gift"){ renderGift(); return; }
   if(pack){
     renderPack();
     const v=packPrecio();
@@ -768,6 +952,8 @@ $("#plans").addEventListener("keydown", e=>{ if((e.key==="Enter"||e.key===" ") &
 /* Modal */
 const ov=$("#overlay");
 function open(){
+  if(st.modo==="gift") return openGift();
+  formModo("cot"); $("#vGiftOk").hidden=true;
   if(st.modo==="pack"){ const v=packPrecio();
     $("#recap").innerHTML = `<span><b>${PK.nombre}</b> · ${esc(pk("etapa").nombre)}</span><span><b>${v===null?"A medida":"desde "+ufFmt(v)+" UF"}</b></span>`;
     ov.hidden=false; $("#vForm").hidden=false; $("#vDoc").hidden=true; document.body.style.overflow="hidden";
@@ -793,6 +979,8 @@ let summary="", RESPUESTA="";
 
 $("#form").addEventListener("submit", e=>{
   e.preventDefault();
+  if(FORM_MODO==="gift") return enviarGift();
+  if(FORM_MODO==="canje") return enviarCanje();
   const v=id=>$("#"+id).value.trim();
   const errs=[];
   ["fNom","fApe","fEmp","fCel","fMail"].forEach(id=>{ const empty=!v(id); (id==="fCel"?$("#celBox"):$("#"+id)).classList.toggle("err",empty); if(empty) errs.push("vacío"); });
@@ -1193,6 +1381,339 @@ function descargarPDF(){
       });});
   }).catch(e=>{ console.error("PDF:",e); window.print(); }).finally(fin);
 }
+
+/* ======================= GIFT CARD NAVIDAD 2026 (v18) ======================= */
+const GC = {
+  hasta: "2026-12-22 23:59",          // se muestra la opción hasta esta fecha y hora (Chile)
+  canjeHasta: "2027-06-30 23:59",     // vigencia de las gift cards
+  vigencia: "30 de junio de 2027", vigenciaCorta: "30-06-2027",
+  prefijo: "CONFIN-NAV26-",
+  endpoint: "giftcard.php",           // contador de códigos en Hostinger (misma carpeta /cotiza/)
+  tipos: {
+    primer:   {id:"primer", emoji:"🚀", nombre:"Primer Paso", serv:"Pack Formalízate", clase:"gc-p", uf:3,
+               desc:"Creación o formalización de empresa + inicio de actividades.", canje:"Pack Formalízate"},
+    ordenate: {id:"ordenate", emoji:"🧭", nombre:"Ordénate", serv:"Asesoría 1 a 1", clase:"gc-o", uf:1,
+               desc:"Sesión de asesoría 1 a 1 con diagnóstico y plan de acción.", canje:"Asesoría 1 a 1 (diagnóstico y plan de acción)"}
+  }
+};
+const gcAhoraCL = () => { try{
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-CA",{timeZone:"America/Santiago",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+  return `${p.year}-${p.month}-${p.day} ${p.hour}:${p.minute}`;
+}catch(_){ const d=new Date(), z=n=>String(n).padStart(2,"0"); return `${d.getFullYear()}-${z(d.getMonth()+1)}-${z(d.getDate())} ${z(d.getHours())}:${z(d.getMinutes())}`; } };
+const GC_ACTIVA = gcAhoraCL() <= GC.hasta;
+const GC_CANJE_ACTIVO = gcAhoraCL() <= GC.canjeHasta;
+const gc = {tipo:"primer"};
+let FORM_MODO = "cot";
+const gcT = () => GC.tipos[gc.tipo];
+const gcVal = id => ($("#"+id).value||"").trim();
+
+/* RUT chileno: formato y dígito verificador */
+function rutLimpio(r){ return String(r||"").replace(/[^0-9kK]/g,"").toUpperCase(); }
+function rutValido(r){
+  const s=rutLimpio(r); if(s.length<8||s.length>9) return false;
+  const cuerpo=s.slice(0,-1), dv=s.slice(-1); let suma=0, m=2;
+  for(let i=cuerpo.length-1;i>=0;i--){ suma+= +cuerpo[i]*m; m = m===7?2:m+1; }
+  const r11=11-(suma%11), esp = r11===11?"0":r11===10?"K":String(r11);
+  return esp===dv;
+}
+function rutFmt(r){ const s=rutLimpio(r); if(s.length<2) return s; const c=s.slice(0,-1).replace(/\B(?=(\d{3})+(?!\d))/g,"."); return `${c}-${s.slice(-1)}`; }
+
+/* Tarjetas del paso 1 */
+function gcPintarTarjetas(){
+  $("#gcCards").innerHTML = Object.values(GC.tipos).map(t=>`<label class="gcard ${t.clase}">
+    <input type="radio" name="gcTipo" value="${t.id}" ${t.id===gc.tipo?"checked":""}>
+    <span class="in"><span class="em" aria-hidden="true">${t.emoji}</span><h3>${t.nombre}</h3><span class="sv">${t.serv}</span>
+    <p>${t.desc}</p><span class="pr"><b class="num">${ufFmt(t.uf)} UF</b><span class="num">≈ ${clp(t.uf*UF)} · exento de IVA</span></span></span>
+    <span class="ok" aria-hidden="true">✓</span></label>`).join("");
+}
+/* Vista previa en vivo */
+function gcPreview(){
+  const t=gcT(), para=gcVal("gcPara"), de=gcVal("gcDe"), msg=gcVal("gcMsgT");
+  $("#gcTicket").dataset.tipo=t.id;
+  $("#gctName").textContent=`${t.emoji} ${t.nombre}`;
+  $("#gctServ").textContent=t.serv;
+  $("#gctMsg").textContent= `“${msg || "¡Feliz Navidad y un próspero 2027 para tu emprendimiento!"}”`;
+  $("#gctPara").textContent= para || "Nombre de quien la recibe";
+  $("#gctDe").textContent= de || "Tu firma";
+  const n=($("#gcMsgT").value||"").length; $("#gcCount").textContent=`${n}/140`; $("#gcCount").classList.toggle("full",n>=140);
+}
+function renderGift(){
+  const t=gcT();
+  $("#heroH").innerHTML = `Regala un <em>buen comienzo</em> esta Navidad 🎄`;
+  $("#heroP").textContent = "Una gift card de Confín para ese amigo o familiar emprendedor. Elígela, personalízala y te la enviamos en PDF.";
+  $("#noteTxt").innerHTML = `<b>Gift card nominativa.</b> Válida solo para el servicio indicado, hasta el ${GC.vigencia}. No canjeable por dinero. El documento tributario exento se emite a nombre de quien compra.`;
+  $("#sumLbl").textContent = `Gift Card · ${t.nombre}`; $("#mPlan").textContent = `Gift Card ${t.nombre}`;
+  $("#sumUF").innerHTML = `${ufFmt(t.uf)} <small>UF</small>`;
+  $("#sumCLP").textContent = `≈ ${clp(t.uf*UF)} · pago único · exento de IVA`;
+  $("#sumRenta").textContent = `${t.serv} · válida hasta el ${GC.vigenciaCorta}`;
+  $("#mUF").textContent = `${ufFmt(t.uf)} UF`; $("#mCLP").textContent = `≈ ${clp(t.uf*UF)}`;
+  $("#ufNote").textContent = `Valores en pesos calculados con UF ${clp(UF)} (${UF_FECHA}). Se factura en pesos al valor de la UF del día de emisión.`;
+  gcPintarTarjetas(); gcPreview();
+}
+
+/* Modo del formulario del modal: cot (cotización normal) · gift (compra) · canje */
+const FM = {};
+function formModo(m){
+  FORM_MODO = m;
+  const empDiv=$("#fEmp").parentElement, rutDiv=$("#fRut").parentElement, msgDiv=$("#fMsg").parentElement, hint=$("#form > p.hint");
+  const consSpan=$("#consBox span"), empLbl=$('label[for="fEmp"]');
+  if(!FM.done){ Object.assign(FM,{done:true, title:$("#mTitle").textContent, btn:$("#sendBtn").textContent, hint:hint?hint.textContent:"",
+    cons:consSpan.innerHTML, emp:empLbl.innerHTML, msgPh:$("#fMsg").placeholder}); }
+  $("#gcExtra").hidden = m!=="gift"; $("#cjExtra").hidden = m!=="canje";
+  empDiv.hidden = m==="gift"; rutDiv.hidden = m==="gift"; msgDiv.hidden = m==="gift";
+  $("#err").hidden = true;
+  if(m==="cot"){
+    $("#mTitle").textContent=FM.title; $("#sendBtn").textContent=FM.btn; if(hint) hint.textContent=FM.hint;
+    consSpan.innerHTML=FM.cons; empLbl.innerHTML=FM.emp; $("#fMsg").placeholder=FM.msgPh;
+  } else if(m==="gift"){
+    $("#mTitle").textContent="Paso 3 · Tus datos"; $("#sendBtn").textContent="Solicitar gift card";
+    if(hint) hint.textContent="Te escribiremos por WhatsApp o correo para coordinar el pago.";
+    consSpan.innerHTML=`Autorizo a Confín a usar estos datos solo para emitir el documento tributario y enviar la gift card (ver <a href="${BASE_DIR}privacidad.html" target="_blank" rel="noopener">política de privacidad</a>).`;
+  } else {
+    $("#mTitle").textContent="Canjear gift card"; $("#sendBtn").textContent="Canjear gift card";
+    if(hint) hint.textContent="Revisaremos tu código y te contactaremos para coordinar el servicio.";
+    consSpan.innerHTML=`Acepto la <a href="${BASE_DIR}privacidad.html" target="_blank" rel="noopener">política de privacidad</a> y que Confín me contacte por WhatsApp o correo para coordinar el canje.`;
+    empLbl.innerHTML=`Empresa o emprendimiento <i>(opcional)</i>`; $("#fMsg").placeholder="Cuéntanos de tu emprendimiento y cuándo te acomoda partir…";
+  }
+  $("#fCons").checked=false; $("#consBox").classList.remove("err"); $("#gcTerms").checked=false; $("#gcTermsBox").classList.remove("err");
+  document.querySelectorAll("#form .err").forEach(x=>x.classList.remove("err"));
+}
+function abrirModal(){
+  ov.hidden=false; $("#vForm").hidden=false; $("#vDoc").hidden=true; $("#vGiftOk").hidden=true;
+  document.body.style.overflow="hidden"; ov.scrollTop=0; setTimeout(()=>$("#fNom").focus(),50);
+}
+function openGift(){
+  const para=gcVal("gcPara"), de=gcVal("gcDe"), e=$("#gcErr");
+  $("#gcPara").classList.toggle("err",!para); $("#gcDe").classList.toggle("err",!de);
+  if(!para||!de){
+    e.hidden=false; e.textContent="Completa para quién es la gift card y tu firma (De) para continuar.";
+    $(!para?"#gcPara":"#gcDe").focus(); $("#gcPara").scrollIntoView({behavior:"smooth",block:"center"}); return;
+  }
+  e.hidden=true;
+  formModo("gift");
+  const t=gcT();
+  $("#recap").innerHTML=`<span>🎁 <b>Gift Card ${t.nombre}</b> · Para: ${esc(para)}</span><span><b>${ufFmt(t.uf)} UF</b> · ≈ ${clp(t.uf*UF)}</span>`;
+  abrirModal(); czInicio(); czTrack("giftcard_formulario",{tipo:t.id, valor_uf:t.uf, origen:czAtribucion().origen});
+}
+let CJ = {info:null};
+function openCanje(codigo){
+  formModo("canje"); CJ={info:null};
+  $("#recap").innerHTML=`<span>🎁 <b>Canje de gift card</b></span><span>Válida hasta el ${GC.vigenciaCorta}</span>`;
+  $("#cjCode").value = codigo ? String(codigo).toUpperCase() : "";
+  document.querySelectorAll('input[name="cjServ"]').forEach(x=>x.checked=false);
+  $("#cjSt").hidden=true;
+  abrirModal(); setTimeout(()=>$("#cjCode").focus(),60);
+  if(codigo) cjConsultar();
+  czInicio(); czTrack("giftcard_canje_abierto",{origen:czAtribucion().origen});
+}
+
+/* Códigos correlativos: los entrega giftcard.php (Hostinger). Si no responde, código provisorio. */
+function gcUrl(){ return BASE_DIR + GC.endpoint; }
+async function gcFetchJSON(url, opts, ms){
+  const ctl=new AbortController(), to=setTimeout(()=>ctl.abort(), ms||6000);
+  try{ const r=await fetch(url,{...(opts||{}), signal:ctl.signal, cache:"no-store"}); if(!r.ok) throw r.status; return await r.json(); }
+  finally{ clearTimeout(to); }
+}
+async function gcNuevoCodigo(tipo){
+  try{
+    const j=await gcFetchJSON(gcUrl(),{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams({accion:"nuevo",tipo})});
+    if(j && j.ok && /^CONFIN-NAV26-\d{3,}$/.test(j.codigo)) return {codigo:j.codigo, provisorio:false};
+  }catch(e){ console.error("Contador de gift cards no respondió:", e); }
+  const L="ABCDEFGHJKLMNPQRSTUVWXYZ23456789"; let s=""; for(let i=0;i<4;i++) s+=L[Math.floor(Math.random()*L.length)];
+  return {codigo:`${GC.prefijo}P${s}`, provisorio:true};
+}
+
+/* Envío del aviso a Confín por el mismo canal del cotizador (EmailJS "Aviso Confín"; respaldo FormSubmit) */
+function gcEnviarAviso(asunto, html, replyTo, campos, contacto){
+  if(!CONFIG.web) return Promise.resolve("prueba");
+  const avisoEJ = () => esperarEmailJS(8000).then(()=>emailjs.send(EJ.serviceId, EJ.templateAviso, {
+      asunto, reply_to: replyTo, cliente: contacto.nombre, celular: contacto.celular, correo: replyTo,
+      cotizacion: contacto.codigo, origen: czAtribucion().origen, aviso_html: html
+    }, {publicKey:EJ.publicKey}));
+  const formSubmit = () => fetch(`https://formsubmit.co/ajax/${CONFIG.avisoCorreo}`,{
+    method:"POST", headers:{"Content-Type":"application/json","Accept":"application/json"},
+    body: JSON.stringify({_subject:asunto, _template:"table", _captcha:"false", ...campos, _replyto: replyTo})
+  }).then(r=>r.json().catch(()=>({})).then(j=>{ if(!r.ok || j.success==="false" || j.success===false) throw ("formsubmit: "+(j.message||r.status)); }));
+  return (EJ.templateAviso && ejListo()) ? avisoEJ().catch(e=>{ console.error("Aviso EmailJS falló, uso respaldo:", e); return formSubmit(); }) : formSubmit();
+}
+function gcAvisoHTML(titulo, sub, filas, contacto, waTexto, nota){
+  const P="#00616F", M="#CF00A5";
+  const cel=contacto.cel;
+  const btn=(h,t,c)=>`<a href="${h}" style="display:inline-block;background:${c};color:#fff;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:8px;font-size:14px;margin:0 8px 8px 0">${t}</a>`;
+  const row=(k,v)=>`<tr><td style="padding:6px 12px 6px 0;color:#737273;font-size:13px;white-space:nowrap;vertical-align:top">${k}</td><td style="padding:6px 0;font-size:15px;font-weight:700">${v}</td></tr>`;
+  return `<div style="font-family:Arial,Helvetica,sans-serif;color:#252525;max-width:600px">
+  <p style="font-size:20px;font-weight:800;color:${P};margin:0 0 4px">${titulo}</p>
+  <p style="font-size:13px;color:#737273;margin:0 0 14px">${sub}</p>
+  <div style="border:2px solid ${M};border-radius:10px;padding:14px 16px;margin:0 0 16px">
+  <table style="border-collapse:collapse">${filas.map(([k,v])=>row(k,v)).join("")}</table>
+  <p style="margin:12px 0 0">${btn(`https://wa.me/56${cel}?text=${encodeURIComponent(waTexto)}`,"Escribirle por WhatsApp","#25D366")}${btn(`mailto:${contacto.mail}`,"Responderle por correo",P)}</p>
+  </div>${nota?`<p style="font-size:12px;color:#737273;margin:0">${nota}</p>`:""}</div>`;
+}
+function gcConfirmar(em, h, p, codigo, lista, titulo){
+  $("#gcOkT").textContent=titulo; $("#gcOkEm").textContent=em; $("#gcOkH").textContent=h; $("#gcOkP").textContent=p;
+  $("#gcOkCode").textContent=codigo; $("#gcOkCode").hidden=!codigo;
+  $("#gcOkList").innerHTML=lista.map(([k,v])=>`<li>${k}: <b>${esc(v)}</b></li>`).join("");
+  $("#vForm").hidden=true; $("#vGiftOk").hidden=false; ov.scrollTop=0;
+}
+function gcValidarContacto(errs){
+  const v=gcVal; const cel=v("fCel").replace(/\D/g,"");
+  ["fNom","fApe","fCel","fMail"].forEach(id=>{ const empty=!v(id); (id==="fCel"?$("#celBox"):$("#"+id)).classList.toggle("err",empty); if(empty) errs.push("vacío"); });
+  if(v("fMail") && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v("fMail"))){ $("#fMail").classList.add("err"); errs.push("mail"); }
+  if(v("fCel") && cel.length<8){ $("#celBox").classList.add("err"); errs.push("cel"); }
+  return cel.replace(/^56/,"");
+}
+async function enviarGift(){
+  const errs=[], m=$("#err"), t=gcT();
+  const cel=gcValidarContacto(errs);
+  const rut=gcVal("gcRut"); const rutOk=rutValido(rut); $("#gcRut").classList.toggle("err",!rutOk); if(!rut) errs.push("vacío"); else if(!rutOk) errs.push("rut");
+  const doc=(document.querySelector('input[name="gcDoc"]:checked')||{}).value||"boleta";
+  if(doc==="factura"){
+    ["gcRazon","gcGiro","gcDir"].forEach(id=>{ const e=!gcVal(id); $("#"+id).classList.toggle("err",e); if(e) errs.push("vacío"); });
+    const re=gcVal("gcRutEmp"), reOk=rutValido(re); $("#gcRutEmp").classList.toggle("err",!reOk); if(!re) errs.push("vacío"); else if(!reOk) errs.push("rut");
+  }
+  const envio=(document.querySelector('input[name="gcEnvio"]:checked')||{}).value||"mi";
+  if(envio==="dest"){ const d=gcVal("gcDest"), ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d); $("#gcDest").classList.toggle("err",!ok); if(!d) errs.push("vacío"); else if(!ok) errs.push("mail"); }
+  const terms=$("#gcTerms").checked; $("#gcTermsBox").classList.toggle("err",!terms); if(!terms) errs.push("terms");
+  const cons=$("#fCons").checked; $("#consBox").classList.toggle("err",!cons); if(!cons) errs.push("cons");
+  if(errs.length){
+    m.hidden=false;
+    m.textContent = errs.includes("vacío") ? "Completa los campos marcados para solicitar tu gift card."
+      : errs.includes("rut") ? "Revisa el RUT: debe tener el formato 12.345.678-9 y su dígito verificador correcto."
+      : errs.includes("mail") ? "Revisa el correo: debe tener el formato nombre@correo.cl."
+      : errs.includes("cel") ? "Revisa el celular: ingresa los 9 dígitos, por ejemplo 9 1234 5678."
+      : "Para continuar, acepta los términos de la gift card y la autorización de uso de datos.";
+    return;
+  }
+  m.hidden=true;
+  const btn=$("#sendBtn"), bt=btn.textContent; btn.disabled=true; btn.textContent="Enviando…";
+  const d={ tipo:t, para:gcVal("gcPara"), de:gcVal("gcDe"), msg:gcVal("gcMsgT"),
+    nom:gcVal("fNom"), ape:gcVal("fApe"), cel, mail:gcVal("fMail"), rut:rutFmt(rut), doc,
+    fact: doc==="factura" ? {razon:gcVal("gcRazon"), rut:rutFmt(gcVal("gcRutEmp")), giro:gcVal("gcGiro"), dir:gcVal("gcDir")} : null,
+    envio, dest: envio==="dest" ? gcVal("gcDest") : gcVal("fMail") };
+  try{
+    const {codigo, provisorio} = await gcNuevoCodigo(t.id);
+    const valor=`${ufFmt(t.uf)} UF (≈ ${clp(t.uf*UF)}) · exento de IVA`;
+    const nombre=`${d.nom} ${d.ape}`;
+    const docTxt = d.doc==="factura" ? `Factura exenta — ${d.fact.razon} · RUT ${d.fact.rut} · Giro: ${d.fact.giro} · ${d.fact.dir}` : "Boleta exenta";
+    const envioTxt = d.envio==="dest" ? `Directo a quien la recibe: ${d.dest}` : `Al correo de quien compra: ${d.dest}`;
+    const fmtCel = "+56 "+cel.replace(/^(\d)(\d{4})(\d{4})$/,"$1 $2 $3");
+    const filas=[["Código",`<span style="color:#CF00A5">${codigo}</span>${provisorio?" (provisorio)":""}`],["Gift card",`${t.emoji} ${t.nombre} · ${t.serv}`],["Valor",esc(valor)],
+      ["Para",esc(d.para)],["De",esc(d.de)],["Mensaje",esc(d.msg||"—")],["Compra",esc(nombre)],["RUT",esc(d.rut)],
+      ["Celular",`<a href="tel:+56${cel}" style="color:#252525">${fmtCel}</a>`],["Correo",`<a href="mailto:${esc(d.mail)}" style="color:#252525">${esc(d.mail)}</a>`],
+      ["Documento",esc(docTxt)],["Enviar gift card",esc(envioTxt)],["Origen",esc(czAtribucion().origen)]];
+    const wa=[`Hola ${d.nom}`,``,`Gracias por elegir la Gift Card *${t.nombre}* de Confín (código ${codigo}) para ${d.para}.`,``,
+      `Te escribimos para coordinar el pago de ${ufFmt(t.uf)} UF (aprox. ${clp(t.uf*UF)}). Apenas lo confirmemos, te enviamos la gift card en PDF en menos de 24 horas.`,``,
+      `*Equipo Confín Consultora Limitada*`].join("\n");
+    const html=gcAvisoHTML(`🎁 Nueva Gift Card ${codigo}`, `${t.nombre} · ${esc(valor)} · válida hasta el ${GC.vigenciaCorta}`, filas, {cel, mail:d.mail}, wa,
+      `${provisorio?"⚠️ El contador de códigos no respondió: este código es provisorio, asígnale el correlativo que corresponda. ":""}Si respondes este aviso, la respuesta le llega directo a quien compra. Aceptó los términos de la gift card y autorizó el uso de sus datos para emitir el documento y enviar la gift card.`);
+    const campos={"Código":codigo+(provisorio?" (provisorio)":""),"Gift card":`${t.nombre} · ${t.serv}`,"Valor":valor,"Para":d.para,"De":d.de,"Mensaje":d.msg||"—",
+      "Compra":nombre,"RUT":d.rut,"Celular":fmtCel,"Correo":d.mail,"Documento":docTxt,"Enviar gift card":envioTxt,"Origen":czAtribucion().origen,
+      "WhatsApp para coordinar el pago":`https://wa.me/56${cel}?text=${encodeURIComponent(wa)}`,"Consentimiento":"Aceptó términos de la gift card y uso de datos"};
+    await gcEnviarAviso(`🎁 Nueva Gift Card – ${codigo}`, html, d.mail, campos, {nombre, celular:fmtCel, codigo});
+    czTrack("giftcard_solicitud",{tipo:t.id, valor_uf:t.uf, documento:d.doc, envio:d.envio, origen:czAtribucion().origen});
+    gcConfirmar("🎄","¡Listo!","Te escribiremos para coordinar el pago. Apenas lo confirmemos, te enviamos la gift card en PDF en menos de 24 horas 🎄", codigo,
+      [["Gift card",`${t.nombre} · ${t.serv}`],["Valor",`${ufFmt(t.uf)} UF`],["Para",d.para],["De",d.de],["Documento",d.doc==="factura"?"Factura exenta":"Boleta exenta"],["Se enviará a",d.dest]],
+      "Solicitud recibida");
+  }catch(e){
+    console.error("Gift card: envío falló", e); czTrack("giftcard_error_envio",{tipo:t.id});
+    m.hidden=false; m.textContent="No pudimos enviar tu solicitud en este momento. Inténtalo de nuevo o escríbenos al WhatsApp +56 9 8463 0104.";
+  }finally{ btn.disabled=false; btn.textContent=bt; }
+}
+
+/* Canje */
+const CJ_RE=/^CONFIN-NAV26-[A-Z0-9]{3,6}$/;
+let cjTimer=null;
+async function cjConsultar(){
+  const c=gcVal("cjCode").toUpperCase().replace(/\s+/g,""), st=$("#cjSt"); CJ.info=null;
+  if(!CJ_RE.test(c)){ st.hidden=true; return; }
+  try{
+    const j=await gcFetchJSON(`${gcUrl()}?accion=consultar&codigo=${encodeURIComponent(c)}`,{},5000);
+    if(gcVal("cjCode").toUpperCase().replace(/\s+/g,"")!==c) return;
+    CJ.info=j;
+    if(j && j.existe){
+      if(j.tipo && GC.tipos[j.tipo]){ const r=document.querySelector(`input[name="cjServ"][value="${j.tipo}"]`); if(r) r.checked=true; }
+      if(j.canjeado){ st.className="cj-st bad"; st.textContent="Este código figura como ya canjeado. Si crees que es un error, envía igual tu solicitud y lo revisamos."; }
+      else { const t=GC.tipos[j.tipo]; st.className="cj-st ok"; st.textContent=`✓ Gift card ${t?t.nombre+" · "+t.canje:"válida"}`; }
+    } else { st.className="cj-st info"; st.textContent="No encontramos este código. Revisa que esté bien escrito; si es correcto, elige el servicio y lo verificaremos."; }
+    st.hidden=false;
+  }catch(_){ st.hidden=true; }   /* sin conexión al contador: se elige el servicio a mano y Confín verifica */
+}
+async function enviarCanje(){
+  const errs=[], m=$("#err");
+  const cel=gcValidarContacto(errs);
+  const code=gcVal("cjCode").toUpperCase().replace(/\s+/g,""); $("#cjCode").value=code;
+  const codeOk=CJ_RE.test(code); $("#cjCode").classList.toggle("err",!codeOk); if(!codeOk) errs.push("code");
+  const serv=(document.querySelector('input[name="cjServ"]:checked')||{}).value; if(!serv) errs.push("serv");
+  const cons=$("#fCons").checked; $("#consBox").classList.toggle("err",!cons); if(!cons) errs.push("cons");
+  if(!GC_CANJE_ACTIVO) errs.push("vencida");
+  if(errs.length){
+    m.hidden=false;
+    m.textContent = errs.includes("vencida") ? `Las gift cards de Navidad 2026 vencieron el ${GC.vigenciaCorta}.`
+      : errs.includes("vacío") ? "Completa los campos marcados para canjear tu gift card."
+      : errs.includes("code") ? "Revisa el código: tiene el formato CONFIN-NAV26-001."
+      : errs.includes("mail") ? "Revisa el correo: debe tener el formato nombre@correo.cl."
+      : errs.includes("cel") ? "Revisa el celular: ingresa los 9 dígitos, por ejemplo 9 1234 5678."
+      : errs.includes("serv") ? "Elige el servicio que quieres canjear."
+      : "Para continuar, acepta la política de privacidad.";
+    return;
+  }
+  m.hidden=true;
+  const btn=$("#sendBtn"), bt=btn.textContent; btn.disabled=true; btn.textContent="Enviando…";
+  const t=GC.tipos[serv], nombre=`${gcVal("fNom")} ${gcVal("fApe")}`, mail=gcVal("fMail"), emp=gcVal("fEmp"), rutE=gcVal("fRut"), msg=gcVal("fMsg");
+  const fmtCel="+56 "+cel.replace(/^(\d)(\d{4})(\d{4})$/,"$1 $2 $3");
+  const verif = CJ.info ? (CJ.info.existe ? `Registrado como ${GC.tipos[CJ.info.tipo]?GC.tipos[CJ.info.tipo].nombre:"—"}${CJ.info.tipo && CJ.info.tipo!==serv?" ⚠️ distinto al servicio elegido":""}${CJ.info.canjeado?" ⚠️ figura como YA CANJEADO":""}` : "⚠️ No está en el registro de códigos") : "Sin verificar (contador no respondió)";
+  try{
+    const filas=[["Código",`<span style="color:#CF00A5">${code}</span>`],["Verificación",esc(verif)],["Servicio",`${t.emoji} ${esc(t.canje)}`],["Nombre",esc(nombre)],
+      ["Empresa",esc(emp||"—")+(rutE?" · RUT "+esc(rutE):"")],["Celular",`<a href="tel:+56${cel}" style="color:#252525">${fmtCel}</a>`],
+      ["Correo",`<a href="mailto:${esc(mail)}" style="color:#252525">${esc(mail)}</a>`],["Mensaje",esc(msg||"—")],["Origen",esc(czAtribucion().origen)]];
+    const wa=[`Hola ${gcVal("fNom")}`,``,`Recibimos el canje de tu gift card *${t.nombre}* (código ${code}).`,`Te escribimos para coordinar tu ${t.canje.toLowerCase()}.`,``,`*Equipo Confín Consultora Limitada*`].join("\n");
+    const html=gcAvisoHTML(`🎁 Canje de Gift Card ${code}`, `${t.nombre} · ${esc(t.canje)}`, filas, {cel, mail}, wa,
+      "Verifica que la gift card esté pagada y no usada antes de prestar el servicio. Si respondes este aviso, la respuesta le llega directo a quien canjea.");
+    const campos={"Código":code,"Verificación":verif,"Servicio":t.canje,"Nombre":nombre,"Empresa":(emp||"—")+(rutE?` (RUT ${rutE})`:""),"Celular":fmtCel,"Correo":mail,"Mensaje":msg||"—","Origen":czAtribucion().origen,
+      "WhatsApp":`https://wa.me/56${cel}?text=${encodeURIComponent(wa)}`};
+    await gcEnviarAviso(`🎁 Canje Gift Card – ${code} – ${nombre}`, html, mail, campos, {nombre, celular:fmtCel, codigo:code});
+    if(CONFIG.web) gcFetchJSON(gcUrl(),{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams({accion:"canjear",codigo:code})}).catch(()=>{});
+    czTrack("giftcard_canje",{tipo:serv, origen:czAtribucion().origen});
+    gcConfirmar("🎁","¡Recibimos tu código!",`Te contactaremos por WhatsApp o correo para coordinar tu ${t.canje.toLowerCase()}.`, code,
+      [["Servicio",t.canje],["Nombre",nombre],["Correo",mail]], "Canje recibido");
+  }catch(e){
+    console.error("Canje: envío falló", e);
+    m.hidden=false; m.textContent="No pudimos enviar tu solicitud en este momento. Inténtalo de nuevo o escríbenos al WhatsApp +56 9 8463 0104.";
+  }finally{ btn.disabled=false; btn.textContent=bt; }
+}
+
+/* Eventos */
+$("#gctLogo").src = LOGO;
+document.addEventListener("change", e=>{
+  const t=e.target;
+  if(t.name==="gcTipo"){ gc.tipo=t.value; render(); czInicio(); czTrack("giftcard_elegida",{tipo:gc.tipo}); setTimeout(()=>{ const r=document.querySelector(`input[name="gcTipo"][value="${gc.tipo}"]`); if(r) r.focus({preventScroll:true}); },0); }
+  if(t.name==="gcDoc") $("#gcFact").hidden = t.value!=="factura";
+  if(t.name==="gcEnvio") $("#gcDestBox").hidden = t.value!=="dest";
+});
+["gcPara","gcDe","gcMsgT"].forEach(id=>$("#"+id).addEventListener("input",()=>{ $("#"+id).classList.remove("err"); if(gcVal("gcPara")&&gcVal("gcDe")) $("#gcErr").hidden=true; gcPreview(); }));
+["#gcExtra","#cjExtra"].forEach(sel=>$(sel).addEventListener("input",e=>{ if(e.target.classList) e.target.classList.remove("err"); }));
+$("#gcRut").addEventListener("blur",()=>{ if(rutValido($("#gcRut").value)) $("#gcRut").value=rutFmt($("#gcRut").value); });
+$("#gcRutEmp").addEventListener("blur",()=>{ if(rutValido($("#gcRutEmp").value)) $("#gcRutEmp").value=rutFmt($("#gcRutEmp").value); });
+$("#cjCode").addEventListener("input",()=>{ clearTimeout(cjTimer); cjTimer=setTimeout(cjConsultar,450); });
+$("#cjLink").addEventListener("click", e=>{ e.preventDefault(); openCanje(""); });
+const gcTerms=$("#gcTermsOv");
+const gcTermsCerrar=()=>{ gcTerms.hidden=true; $("#gcTermsBtn").focus(); };
+$("#gcTermsBtn").addEventListener("click", e=>{ e.preventDefault(); e.stopPropagation(); gcTerms.hidden=false; $("#gcTermsOk").focus(); });
+$("#gcTermsX").onclick=gcTermsCerrar; $("#gcTermsOk").onclick=gcTermsCerrar;
+gcTerms.addEventListener("click", e=>{ if(e.target===gcTerms) gcTermsCerrar(); });
+document.addEventListener("keydown", e=>{ if(e.key==="Escape" && !gcTerms.hidden){ e.stopImmediatePropagation(); gcTermsCerrar(); } }, true);
+
+/* Visibilidad según fecha (hora de Chile) y enlaces directos: ?modo=gift · ?canje=CODIGO */
+(()=>{
+  $('.tab[data-modo="gift"]').hidden = !GC_ACTIVA;
+  $("#cjLinkBox").hidden = !GC_CANJE_ACTIVO || !!SHARED;
+  const q=new URLSearchParams(location.search);
+  if(!SHARED && GC_ACTIVA && q.get("modo")==="gift") st.modo="gift";
+  if(st.modo==="gift" && !GC_ACTIVA) st.modo="mensual";
+  const cj=q.get("canje");
+  if(!SHARED && cj!==null && GC_CANJE_ACTIVO) setTimeout(()=>openCanje(cj),0);
+})();
+/* ===================== FIN GIFT CARD NAVIDAD 2026 ===================== */
 
 (async()=>{
   try{
